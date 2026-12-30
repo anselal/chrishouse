@@ -502,10 +502,16 @@
             }
 
             .nav-links a {
+                display: block; /* fixes the cut-off lines and cramped spacing */
                 color: var(--navy);
                 padding: 14px 4px;
                 font-size: 1rem;
                 border-bottom: 1px solid var(--border);
+            }
+
+            /* Removes the extra divider below "Contact" above the phone button */
+            .nav-links li:last-child a {
+                border-bottom: none;
             }
 
             .nav-links a::after {
