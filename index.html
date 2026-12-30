@@ -23,7 +23,7 @@
       },
       "telephone": "+49 1520 49 27 454",
       "email": "tzelepischristos83@gmail.com",
-      "image": "https://apartments-tzelepis.gr/assets/img/building/hero-image.jpg"
+      "image": "https://apartments-tzelepis.gr/assets/img/hero-image.jpg"
     }
     </script>
     <style>
@@ -191,7 +191,7 @@
         /* Hero Section */
         header {
             position: relative;
-            background-image: url("assets/img/building/hero-image.jpg");
+            background-image: url("assets/img/hero-image.jpg");
             background-size: cover;
             background-position: center center;
             background-attachment: fixed;
@@ -593,6 +593,14 @@
     <!-- Pricing Section -->
     <section id="pricing">
         <h2>Pricing</h2>
+        <div class="airbnb-embed-frame" data-id="1631183893687884189" data-view="home" data-hide-price="true"
+            style="width:450px;height:300px;margin:auto"><a
+                href="https://www.airbnb.com/rooms/1631183893687884189?guests=1&amp;adults=1&amp;s=66&amp;source=embed_widget">View
+                On Airbnb</a><a
+                href="https://www.airbnb.com/rooms/1631183893687884189?guests=1&amp;adults=1&amp;s=66&amp;source=embed_widget"
+                rel="nofollow">Rental unit in Νέα Μουδανιά · ★5.0 · 2 bedrooms · 4 beds · 1 bath</a>
+            <script async="" src="https://www.airbnb.com/embeddable/airbnb_jssdk"></script>
+        </div>
         <p>
             4 Apartments and 1 Room Studio
         </p>
@@ -664,22 +672,24 @@
     <section id="gallery">
         <h2>Photo Gallery</h2>
         <div class="album-thumbnails">
-            <div class="album" data-album="building">
-                <img src="assets/img/building/building-1.jpg" alt="Building Thumbnail">
-                <p>Building</p>
+            <div class="album" data-album="groundfloor_d1">
+                <img src="assets/img/groundfloor_d1/groundfloor_d1-01.jpg" alt="Ground Floor Apartment D1 Thumbnail">
+                <p>Ground Floor Apartment D1</p>
             </div>
-            <div class="album" data-album="groundfloor">
-                <img src="assets/img/groundfloor-apartment/groundfloor-apartment-1.jpg"
-                    alt="Ground Floor Apartment Thumbnail">
-                <p>Ground Floor Apartment</p>
+            <div class="album" data-album="groundfloor_d2">
+                <img src="assets/img/groundfloor_d2/groundfloor_d2-01.jpg" alt="Ground Floor Apartment D2 Thumbnail">
+                <p>Ground Floor Apartment D2</p>
             </div>
-            <div class="album" data-album="secondfloor">
-                <img src="assets/img/secondfloor-apartment/secondfloor-apartment-11.jpg"
-                    alt="Second Floor Apartment Thumbnail">
-                <p>Second Floor Apartment</p>
+            <div class="album" data-album="firstfloor_d1">
+                <img src="assets/img/firstfloor_d1/firstfloor_d1-01.jpg" alt="First Floor Apartment D1 Thumbnail">
+                <p>First Floor Apartment D1</p>
+            </div>
+            <div class="album" data-album="firstfloor_d2">
+                <img src="assets/img/firstfloor_d2/firstfloor_d2-01.jpg" alt="First Floor Apartment D2 Thumbnail">
+                <p>First Floor Apartment D2</p>
             </div>
             <div class="album" data-album="studio">
-                <img src="assets/img/studio/studio-1.jpg" alt="Studio Thumbnail">
+                <img src="assets/img/studio/studio-01.jpg" alt="Studio Thumbnail">
                 <p>Studio</p>
             </div>
         </div>
@@ -717,71 +727,132 @@
         let currentIndex = 0;
         let currentAlbum = [];
         const albums = {
-            building: [
-                { src: "assets/img/building/building-1.jpg", description: "Building 1" },
-                { src: "assets/img/building/building-2.jpg", description: "Building 2" },
-                { src: "assets/img/building/building-3.jpg", description: "Building 3" },
-                { src: "assets/img/building/building-4.jpg", description: "Building 4" },
-                { src: "assets/img/building/building-5.jpg", description: "Building 5" },
-                { src: "assets/img/building/building-6.jpg", description: "Building 6" },
-                { src: "assets/img/building/building-7.jpg", description: "Building 7" },
-                { src: "assets/img/building/building-8.jpg", description: "Building 8" },
-                { src: "assets/img/building/building-9.jpg", description: "Building 9" },
-                { src: "assets/img/building/building-10.jpg", description: "Building 10" },
-                { src: "assets/img/building/building-11.jpg", description: "Building 11" },
-                { src: "assets/img/building/building-12.jpg", description: "Building 12" },
-                { src: "assets/img/building/building-13.jpg", description: "Building 13" },
-                { src: "assets/img/building/building-14.jpg", description: "Building 14" },
-                { src: "assets/img/building/building-15.jpg", description: "Building 15" },
-                { src: "assets/img/building/building-16.jpg", description: "Building 16" },
-                { src: "assets/img/building/building-17.jpg", description: "Building 17" },
-                { src: "assets/img/building/building-18.jpg", description: "Building 18" },
-                { src: "assets/img/building/building-19.jpg", description: "Building 19" },
-                { src: "assets/img/building/building-20.jpg", description: "Building 20" },
-                { src: "assets/img/building/building-21.jpg", description: "Building 21" },
-                { src: "assets/img/building/building-22.jpg", description: "Building 22" },
-                { src: "assets/img/building/building-23.jpg", description: "Building 23" },
-                { src: "assets/img/building/building-24.jpg", description: "Building 24" },
-                // Add all building images here
+            groundfloor_d1: [
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-01.jpg", description: "Ground Floor D1 1" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-02.jpg", description: "Ground Floor D1 2" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-03.jpg", description: "Ground Floor D1 3" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-04.jpg", description: "Ground Floor D1 4" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-05.jpg", description: "Ground Floor D1 5" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-06.jpg", description: "Ground Floor D1 6" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-07.jpg", description: "Ground Floor D1 7" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-08.jpg", description: "Ground Floor D1 8" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-09.jpg", description: "Ground Floor D1 9" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-10.jpg", description: "Ground Floor D1 10" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-11.jpg", description: "Ground Floor D1 11" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-12.jpg", description: "Ground Floor D1 12" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-13.jpg", description: "Ground Floor D1 13" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-14.jpg", description: "Ground Floor D1 14" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-15.jpg", description: "Ground Floor D1 15" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-16.jpg", description: "Ground Floor D1 16" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-17.jpg", description: "Ground Floor D1 17" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-18.jpg", description: "Ground Floor D1 18" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-19.jpg", description: "Ground Floor D1 19" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-20.jpg", description: "Ground Floor D1 20" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-21.jpg", description: "Ground Floor D1 21" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-22.jpg", description: "Ground Floor D1 22" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-23.jpg", description: "Ground Floor D1 23" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-24.jpg", description: "Ground Floor D1 24" },
+                { src: "assets/img/groundfloor_d1/groundfloor_d1-25.jpg", description: "Ground Floor D1 25" },
             ],
-            groundfloor: [
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-1.jpg", description: "Ground Floor Apartment 1" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-2.jpg", description: "Ground Floor Apartment 2" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-3.jpg", description: "Ground Floor Apartment 3" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-4.jpg", description: "Ground Floor Apartment 4" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-5.jpg", description: "Ground Floor Apartment 5" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-6.jpg", description: "Ground Floor Apartment 6" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-7.jpg", description: "Ground Floor Apartment 7" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-8.jpg", description: "Ground Floor Apartment 8" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-9.jpg", description: "Ground Floor Apartment 9" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-10.jpg", description: "Ground Floor Apartment 10" },
-                { src: "assets/img/groundfloor-apartment/groundfloor-apartment-11.jpg", description: "Ground Floor Apartment 11" },
-                // Add all ground floor apartment images here
+            groundfloor_d2: [
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-01.jpg", description: "Ground Floor D2 1" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-02.jpg", description: "Ground Floor D2 2" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-03.jpg", description: "Ground Floor D2 3" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-04.jpg", description: "Ground Floor D2 4" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-05.jpg", description: "Ground Floor D2 5" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-06.jpg", description: "Ground Floor D2 6" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-07.jpg", description: "Ground Floor D2 7" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-08.jpg", description: "Ground Floor D2 8" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-09.jpg", description: "Ground Floor D2 9" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-10.jpg", description: "Ground Floor D2 10" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-11.jpg", description: "Ground Floor D2 11" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-12.jpg", description: "Ground Floor D2 12" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-13.jpg", description: "Ground Floor D2 13" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-14.jpg", description: "Ground Floor D2 14" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-15.jpg", description: "Ground Floor D2 15" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-16.jpg", description: "Ground Floor D2 16" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-17.jpg", description: "Ground Floor D2 17" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-18.jpg", description: "Ground Floor D2 18" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-19.jpg", description: "Ground Floor D2 19" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-20.jpg", description: "Ground Floor D2 20" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-21.jpg", description: "Ground Floor D2 21" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-22.jpg", description: "Ground Floor D2 22" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-23.jpg", description: "Ground Floor D2 23" },
+                { src: "assets/img/groundfloor_d2/groundfloor_d2-24.jpg", description: "Ground Floor D2 24" },
             ],
-            secondfloor: [
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-1.jpg", description: "Second Floor Apartment 1" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-2.jpg", description: "Second Floor Apartment 2" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-3.jpg", description: "Second Floor Apartment 3" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-4.jpg", description: "Second Floor Apartment 4" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-5.jpg", description: "Second Floor Apartment 5" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-6.jpg", description: "Second Floor Apartment 6" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-7.jpg", description: "Second Floor Apartment 7" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-8.jpg", description: "Second Floor Apartment 8" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-9.jpg", description: "Second Floor Apartment 9" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-10.jpg", description: "Second Floor Apartment 10" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-11.jpg", description: "Second Floor Apartment 11" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-12.jpg", description: "Second Floor Apartment 12" },
-                { src: "assets/img/secondfloor-apartment/secondfloor-apartment-13.jpg", description: "Second Floor Apartment 13" },
-                // Add all second floor apartment images here
+            firstfloor_d1: [
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-01.jpg", description: "First Floor D1 1" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-02.jpg", description: "First Floor D1 2" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-03.jpg", description: "First Floor D1 3" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-04.jpg", description: "First Floor D1 4" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-05.jpg", description: "First Floor D1 5" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-06.jpg", description: "First Floor D1 6" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-07.jpg", description: "First Floor D1 7" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-08.jpg", description: "First Floor D1 8" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-09.jpg", description: "First Floor D1 9" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-10.jpg", description: "First Floor D1 10" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-11.jpg", description: "First Floor D1 11" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-12.jpg", description: "First Floor D1 12" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-13.jpg", description: "First Floor D1 13" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-14.jpg", description: "First Floor D1 14" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-15.jpg", description: "First Floor D1 15" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-16.jpg", description: "First Floor D1 16" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-17.jpg", description: "First Floor D1 17" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-18.jpg", description: "First Floor D1 18" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-19.jpg", description: "First Floor D1 19" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-20.jpg", description: "First Floor D1 20" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-21.jpg", description: "First Floor D1 21" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-22.jpg", description: "First Floor D1 22" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-23.jpg", description: "First Floor D1 23" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-24.jpg", description: "First Floor D1 24" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-25.jpg", description: "First Floor D1 25" },
+                { src: "assets/img/firstfloor_d1/firstfloor_d1-26.jpg", description: "First Floor D1 26" },
+            ],
+            firstfloor_d2: [
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-01.jpg", description: "First Floor D2 1" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-02.jpg", description: "First Floor D2 2" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-03.jpg", description: "First Floor D2 3" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-04.jpg", description: "First Floor D2 4" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-05.jpg", description: "First Floor D2 5" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-06.jpg", description: "First Floor D2 6" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-07.jpg", description: "First Floor D2 7" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-08.jpg", description: "First Floor D2 8" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-09.jpg", description: "First Floor D2 9" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-10.jpg", description: "First Floor D2 10" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-11.jpg", description: "First Floor D2 11" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-12.jpg", description: "First Floor D2 12" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-13.jpg", description: "First Floor D2 13" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-14.jpg", description: "First Floor D2 14" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-15.jpg", description: "First Floor D2 15" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-16.jpg", description: "First Floor D2 16" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-17.jpg", description: "First Floor D2 17" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-18.jpg", description: "First Floor D2 18" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-19.jpg", description: "First Floor D2 19" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-20.jpg", description: "First Floor D2 20" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-21.jpg", description: "First Floor D2 21" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-22.jpg", description: "First Floor D2 22" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-23.jpg", description: "First Floor D2 23" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-24.jpg", description: "First Floor D2 24" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-25.jpg", description: "First Floor D2 25" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-26.jpg", description: "First Floor D2 26" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-27.jpg", description: "First Floor D2 27" },
+                { src: "assets/img/firstfloor_d2/firstfloor_d2-28.jpg", description: "First Floor D2 28" },
             ],
             studio: [
-                { src: "assets/img/studio/studio-1.jpg", description: "Studio 1" },
-                { src: "assets/img/studio/studio-2.jpg", description: "Studio 2" },
-                { src: "assets/img/studio/studio-3.jpg", description: "Studio 3" },
-                { src: "assets/img/studio/studio-4.jpg", description: "Studio 4" },
-                { src: "assets/img/studio/studio-6.jpg", description: "Studio 6" },
-                { src: "assets/img/studio/studio-7.jpg", description: "Studio 7" },
-                // Add all studio images here
+                { src: "assets/img/studio/studio-01.jpg", description: "Studio 1" },
+                { src: "assets/img/studio/studio-02.jpg", description: "Studio 2" },
+                { src: "assets/img/studio/studio-03.jpg", description: "Studio 3" },
+                { src: "assets/img/studio/studio-04.jpg", description: "Studio 4" },
+                { src: "assets/img/studio/studio-05.jpg", description: "Studio 5" },
+                { src: "assets/img/studio/studio-06.jpg", description: "Studio 6" },
+                { src: "assets/img/studio/studio-07.jpg", description: "Studio 7" },
+                { src: "assets/img/studio/studio-08.jpg", description: "Studio 8" },
+                { src: "assets/img/studio/studio-09.jpg", description: "Studio 9" },
+                { src: "assets/img/studio/studio-10.jpg", description: "Studio 10" },
+                { src: "assets/img/studio/studio-11.jpg", description: "Studio 11" },
+                { src: "assets/img/studio/studio-12.jpg", description: "Studio 12" },
+                { src: "assets/img/studio/studio-13.jpg", description: "Studio 13" },
+                { src: "assets/img/studio/studio-14.jpg", description: "Studio 14" },
             ]
         };
 
